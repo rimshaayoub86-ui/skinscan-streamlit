@@ -1,0 +1,1 @@
+Yahan 2 files rakhein: seg_model.pt aur best_model_b2_crop.pt (is txt file ko delete kar sakti hain)
